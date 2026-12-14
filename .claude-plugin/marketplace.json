@@ -1,0 +1,41 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ingeotec",
+  "description": "Claude Code plugins by INGEOTEC.",
+  "owner": {
+    "name": "INGEOTEC",
+    "url": "https://github.com/INGEOTEC"
+  },
+  "plugins": [
+    {
+      "name": "issue-pilot",
+      "source": {
+        "source": "github",
+        "repo": "INGEOTEC/issue-pilot"
+      },
+      "category": "workflow",
+      "description": "Implements your issues one by one, unattended, on a single branch ready for review — on GitHub (issues and a pull request) or without it (markdown issues in the repository, merged or pushed your way): a deterministic plan decides when the conversation is cleared, on-disk state survives it, and a usage guard keeps the run inside your 5-hour and weekly windows.",
+      "author": {
+        "name": "INGEOTEC",
+        "url": "https://github.com/INGEOTEC"
+      },
+      "homepage": "https://github.com/INGEOTEC/issue-pilot",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "bib-curator",
+      "source": {
+        "source": "github",
+        "repo": "INGEOTEC/bib-curator"
+      },
+      "category": "writing",
+      "description": "Curates the bibliography of a LaTeX manuscript: finds references by topic, verifies that each cited entry resolves and matches its source, adds abstracts, and keeps only what is cited.",
+      "author": {
+        "name": "INGEOTEC",
+        "url": "https://github.com/INGEOTEC"
+      },
+      "homepage": "https://github.com/INGEOTEC/bib-curator",
+      "license": "Apache-2.0"
+    }
+  ]
+}
