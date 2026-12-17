@@ -1,0 +1,47 @@
+---
+title: "INGEOTEC plugins"
+toc: false
+---
+
+::: {.home-lead}
+The **ingeotec** catalog gathers the plugins that
+[INGEOTEC](https://ingeotec.github.io/) builds for
+[Claude Code](https://claude.com/product/claude-code),
+[GitHub Copilot CLI](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli)
+and [opencode](https://opencode.ai). Each plugin has a site of its own: pick
+one to learn what it does.
+:::
+
+::: {.plugin-cards}
+
+::: {.plugin-card}
+::: {.plugin-head}
+<img class="plugin-symbol" src="images/issue-pilot-symbol.svg" alt="issue-pilot symbol">
+
+### [issue-pilot](https://ingeotec.github.io/issue-pilot/)
+:::
+
+Implements your issues one by one, unattended, on a single branch ready for review.
+
+::: {.plugin-links}
+[Website](https://ingeotec.github.io/issue-pilot/)
+[GitHub](https://github.com/INGEOTEC/issue-pilot)
+:::
+:::
+
+::: {.plugin-card}
+::: {.plugin-head}
+<img class="plugin-symbol" src="images/bib-curator-symbol.svg" alt="bib-curator symbol">
+
+### [bib-curator](https://ingeotec.github.io/bib-curator/) [In development]{.badge-dev}
+:::
+
+Curates the bibliography of a manuscript: finds, verifies, enriches and prunes references.
+
+::: {.plugin-links}
+[Website](https://ingeotec.github.io/bib-curator/)
+[GitHub](https://github.com/INGEOTEC/bib-curator)
+:::
+:::
+
+:::

@@ -5,6 +5,8 @@ The `ingeotec` catalog (marketplace) of Claude Code plugins by
 catalog, `.claude-plugin/marketplace.json`; the code of each plugin lives in
 its own repository.
 
+Website: <https://ingeotec.github.io/plugins/>.
+
 | Plugin | What it does |
 | --- | --- |
 | [issue-pilot](https://github.com/INGEOTEC/issue-pilot) | Implements your issues one by one, unattended, on a single branch ready for review. |

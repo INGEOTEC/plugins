@@ -1,0 +1,36 @@
+project:
+  type: website
+  output-dir: _site
+
+lang: en
+
+website:
+  title: "INGEOTEC plugins"
+  site-url: https://ingeotec.github.io/plugins/
+  repo-url: https://github.com/INGEOTEC/plugins
+  favicon: images/favicon-32x32.png
+  navbar:
+    logo: images/ingeotec-logo.png
+    logo-alt: "INGEOTEC"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: https://ingeotec.github.io/
+        text: INGEOTEC
+    right:
+      - icon: github
+        href: https://github.com/INGEOTEC/plugins
+        aria-label: GitHub
+  page-footer:
+    center: >
+      INGEOTEC plugins · Code under the Apache 2.0 license
+
+format:
+  html:
+    theme: [cosmo, style.scss]
+    toc: false
+    link-external-newwindow: true
+    include-in-header:
+      text: |
+        <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+        <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
