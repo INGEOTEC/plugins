@@ -1,0 +1,146 @@
+/*-- scss:defaults --*/
+
+// INGEOTEC palette, from the organisation site
+// (ingeotec.github.io, assets/css/_sass/variables.scss). Plain and quiet: the
+// system sans-serif stack, nothing fetched from a third party.
+$navy: #0f2942;
+$blue: #1c4e80;
+$accent: #2e86ab;
+$border: #e2e8f0;
+$muted: #5a6774;
+$text: #1a202c;
+$badge-bg: #e7f1f8;
+
+$font-family-base: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+  Arial, sans-serif;
+$headings-font-family: $font-family-base;
+$font-family-monospace: "SFMono-Regular", Consolas, "Liberation Mono", Menlo,
+  monospace;
+
+$body-bg: #ffffff;
+$body-color: $text;
+$link-color: $blue;
+$link-decoration: none;
+$primary: $blue;
+
+$navbar-bg: #ffffff;
+$navbar-fg: $navy;
+$navbar-hl: $accent;
+
+$grid-body-width: 820px;
+$grid-sidebar-width: 260px;
+$grid-margin-width: 260px;
+
+/*-- scss:rules --*/
+
+h1.title {
+  font-weight: 700;
+  color: $navy;
+}
+
+// Landing page.
+.home-lead p {
+  font-size: 1.2em;
+  line-height: 1.55;
+  margin: 1.4rem 0 1.8rem;
+}
+
+.plugin-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 1.8rem 0 2.2rem;
+
+  .plugin-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid $border;
+    border-top: 3px solid $accent;
+    background: #ffffff;
+    border-radius: 4px;
+    padding: 1.1rem 1.2rem 1.2rem;
+
+    .plugin-head {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      margin-bottom: 0.7rem;
+    }
+
+    .plugin-symbol {
+      width: 44px;
+      height: 44px;
+      flex: none;
+    }
+
+    h3 {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: $navy;
+
+      a {
+        color: inherit;
+      }
+
+      a:hover {
+        color: $accent;
+      }
+    }
+
+    .badge-dev {
+      display: inline-block;
+      margin-left: 0.4rem;
+      padding: 0.1rem 0.5rem;
+      border-radius: 999px;
+      background: $badge-bg;
+      color: $blue;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      vertical-align: middle;
+    }
+
+    p {
+      margin: 0 0 1rem;
+      font-size: 0.95em;
+      line-height: 1.5;
+      color: $muted;
+    }
+
+    .plugin-links {
+      margin-top: auto;
+      font-size: 0.9em;
+      font-weight: 600;
+
+      a + a {
+        margin-left: 1rem;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .plugin-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.navbar {
+  border-bottom: 1px solid $border;
+}
+
+// The INGEOTEC logo is wide (560x240); the navbar logo is sized here rather
+// than left to the file's intrinsic size: without this the image can collapse
+// to zero height.
+.navbar-brand img,
+.navbar-logo {
+  height: 36px;
+  width: auto;
+  max-height: none;
+}
+
+.page-footer {
+  font-size: 0.8rem;
+  color: $muted;
+}
