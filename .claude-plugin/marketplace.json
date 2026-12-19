@@ -36,6 +36,21 @@
       },
       "homepage": "https://github.com/INGEOTEC/bib-curator",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "text-judge",
+      "source": {
+        "source": "github",
+        "repo": "INGEOTEC/text-judge"
+      },
+      "category": "data",
+      "description": "Classifies text with the small model of your coding agent: a rubric written as a prompt, several formulations of it, a majority vote, and the agreement among them as the measure of reliability.",
+      "author": {
+        "name": "INGEOTEC",
+        "url": "https://github.com/INGEOTEC"
+      },
+      "homepage": "https://github.com/INGEOTEC/text-judge",
+      "license": "Apache-2.0"
     }
   ]
 }
