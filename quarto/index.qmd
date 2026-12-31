@@ -34,7 +34,7 @@ Implements your issues one by one, unattended, on a single branch ready for revi
 ::: {.plugin-head}
 <img class="plugin-symbol" src="images/bib-curator-symbol.svg" alt="bib-curator symbol">
 
-### [bib-curator](https://ingeotec.github.io/bib-curator/) [In development]{.badge-dev}
+### [bib-curator](https://ingeotec.github.io/bib-curator/)
 :::
 
 Curates the bibliography of a manuscript: finds, verifies, enriches and prunes references.
