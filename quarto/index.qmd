@@ -7,9 +7,10 @@ toc: false
 The **ingeotec** catalog gathers the plugins that
 [INGEOTEC](https://ingeotec.github.io/) builds for
 [Claude Code](https://claude.com/product/claude-code),
-[GitHub Copilot CLI](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli)
-and [opencode](https://opencode.ai). Each plugin has a site of its own: pick
-one to learn what it does.
+[GitHub Copilot CLI](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli),
+[opencode](https://opencode.ai) and
+[Codex CLI](https://developers.openai.com/codex/cli). Each plugin has a
+site of its own: pick one to learn what it does.
 :::
 
 ::: {.plugin-cards}
