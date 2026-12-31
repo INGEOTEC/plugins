@@ -15,7 +15,7 @@ Website: <https://ingeotec.github.io/plugins/>.
 | Plugin | What it does |
 | --- | --- |
 | [issue-pilot](https://github.com/INGEOTEC/issue-pilot) | Implements your issues one by one, unattended, on a single branch ready for review. |
-| [bib-curator](https://github.com/INGEOTEC/bib-curator) | Curates the bibliography of a LaTeX manuscript: finds, verifies, enriches, and prunes references. *In development.* |
+| [bib-curator](https://github.com/INGEOTEC/bib-curator) | Curates the bibliography of a LaTeX manuscript: finds, verifies, enriches, and prunes references. |
 | [text-judge](https://github.com/INGEOTEC/text-judge) | Classifies text with the small model of your coding agent: several formulations of a rubric, a majority vote, and their agreement as the measure of reliability. *In development.* |
 
 ## Install
@@ -59,16 +59,23 @@ such as `issue-pilot@ingeotec`, is therefore the same in all of them.
 
   ```bash
   codex plugin marketplace add INGEOTEC/plugins
+  codex plugin add bib-curator@ingeotec
   codex plugin add issue-pilot@ingeotec
   ```
 
-  Only the plugins that have a Codex manifest (`.codex-plugin/plugin.json`
-  in their repository) are in the Codex catalog; today that is issue-pilot.
-  To uninstall, the plugin first and then, only if you do not want the
-  catalog either, the marketplace:
+  The Codex catalog lists bib-curator and issue-pilot. Each plugin needs
+  a `.codex-plugin/plugin.json` manifest in its repository.
+  To uninstall either plugin, run its removal command.
 
   ```bash
+  codex plugin remove bib-curator@ingeotec
   codex plugin remove issue-pilot@ingeotec
+  ```
+
+  Removing the shared marketplace is optional. Keep it if you still use
+  other INGEOTEC plugins.
+
+  ```bash
   codex plugin marketplace remove ingeotec
   ```
 
